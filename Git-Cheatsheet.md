@@ -13,3 +13,8 @@
 #### To make a new copy of your project onto a local computer.
 1. `$ cd ~` to get to your home directory.
 2. `$ git clone <-github link --->` 
+
+***
+
+#### Gems
+`$ bundle install` to install configured gems for the project, you need to be in the root of the project directory.
