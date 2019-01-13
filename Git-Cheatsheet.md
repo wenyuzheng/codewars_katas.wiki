@@ -18,3 +18,16 @@
 
 #### Gems
 `$ bundle install` to install configured gems for the project, you need to be in the root of the project directory.
+
+#### Git pull from github
+`$ git pull origin master`
+
+#### Remove all current unstaged changes
+`$ git checkout .`
+
+#### Run rspec
+`$ rspec`
+
+
+
+
